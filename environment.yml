@@ -1,0 +1,11 @@
+name: watchlater
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - ffmpeg
+  - pip:
+    - yt-dlp>=2024.03.10
+    - ffmpeg-python>=0.2.0
